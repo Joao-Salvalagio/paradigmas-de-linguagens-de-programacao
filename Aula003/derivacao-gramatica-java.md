@@ -2,7 +2,7 @@
 
 **Disciplina:** Paradigmas de Linguagens de Programação<br>
 **Professor:** Munif Gebara Junior<br>
-**Aluno:** João Miguel Silva Salvalagio<br>
+**Alunos:** João Miguel Silva Salvalagio, Eduardo Barella, Gabriel dos Santos, Matheus Mascarello<br>
 **Linguagem escolhida:** Java
 
 ---
